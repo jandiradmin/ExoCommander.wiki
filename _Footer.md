@@ -1,0 +1,1 @@
+[exocommander.top](https://exocommander.top) · [Releases](https://github.com/jandiradmin/ExoCommander/releases) · English · [Українська](https://exocommander.top/uk/guide.html) · [Русский](https://exocommander.top/ru/guide.html)
