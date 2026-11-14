@@ -1,6 +1,6 @@
 # Themes and Appearance
 
-> Themes, transparency, file colours and fonts in lists come in the **next version**. Version 0.1.0 has the macOS light and dark looks.
+> Since version 0.9.0.
 
 ## Themes
 

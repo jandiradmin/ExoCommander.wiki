@@ -4,9 +4,9 @@
 
 ## Appearance
 
-Theme, transparency and blur, alternating rows *(next version)*; font and font size, row height, thumbnail size, terminal font and size, the active border and selected files colours (macOS themes), date format. See [Themes and Appearance](Themes-and-Appearance).
+Theme, transparency and blur, alternating rows; font and font size, row height, thumbnail size, terminal font and size, the active border and selected files colours (macOS themes), date format. See [Themes and Appearance](Themes-and-Appearance).
 
-## File Colors *(next version)*
+## File Colors
 
 Colouring files by type and the groups. See [Themes and Appearance](Themes-and-Appearance#file-colours).
 

@@ -4,7 +4,7 @@
 
 **Space** or **F3** opens Quick Look, the same preview as in Finder.
 
-## Viewer *(next version)*
+## Viewer
 
 **⌥F3** opens any file in the built-in viewer:
 
@@ -15,7 +15,7 @@
 
 It reads the first 8 MB (1 MB in HEX). F3 and Space open the viewer by themselves for file types Quick Look can't show.
 
-## Thumbnails *(next version)*
+## Thumbnails
 
 **⌃L** turns the other panel into thumbnails of the active panel's pictures, videos and PDFs. It is a second view of the same list: the same folder, filter, cursor and selected files.
 

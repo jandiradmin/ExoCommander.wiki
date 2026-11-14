@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-The same list as **F1** in the app. A few keys come in the next version: ⌃L, ⌃= / ⌃− (thumbnails) and ⌥F3 (viewer).
+The same list as **F1** in the app.
 
 ## Panels and navigation
 

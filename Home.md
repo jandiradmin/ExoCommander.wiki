@@ -17,7 +17,7 @@ macOS 13 Ventura or later · Apple silicon and Intel · English, Українс�
 - **Your own commands on F2** with placeholders for the file, the selection and the other panel.
 - **Multi-Rename**, **Find Files**, **favorites and history**, **permissions and dates** (⌃P).
 - **A real Mac app**: Quick Look, drag and drop with Finder, the shared clipboard, Get Info.
-- **Themes, transparency and file colours** *(next version)*: 14 colour themes, a see-through window with blur, files coloured by type.
+- **Themes, transparency and file colours**: 14 colour themes, a see-through window with blur, files coloured by type.
 
 ## Pages
 
