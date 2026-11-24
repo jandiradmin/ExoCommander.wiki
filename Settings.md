@@ -16,7 +16,7 @@ Show **Size** and **Modified**. The widths fit the font by themselves; the name 
 
 ## Behavior
 
-Hidden files by default, asking before the Trash, the text editor for F4, the terminal app for ⌘T, the language (English, Українська, Русский — after a restart).
+Hidden files by default, asking before the Trash, Enter running programs and scripts in the command line, typing going to the command line (off by default; the list is then filtered with ⌥F), the text editor for F4, the terminal app for ⌘T, the language (English, Українська, Русский — after a restart).
 
 ## Commands
 

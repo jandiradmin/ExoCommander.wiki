@@ -10,7 +10,7 @@ The same list as **F1** in the app.
 | `Enter, ⌘↓` | Open the file or enter the folder |
 | `⌥↓, ⌃PageDown` | Enter the folder under the cursor (never opens a file) |
 | `⌥↑, ⌃PageUp, ⌘↑` | Up one level, wherever the cursor is |
-| `Backspace` | Up one level (while nothing is typed in the filter) |
+| `Backspace` | Erase in the filter or in the command line |
 | `← / →` | Cursor to the first / last item |
 | `⌘[ / ⌘], ⌥← / ⌥→` | Back / forward in the panel's history |
 | `Mouse side buttons` | Back / forward in the panel's history |
@@ -82,6 +82,7 @@ The same list as **F1** in the app.
 | Keys | Action |
 |---|---|
 | `Typing` | Filter the list by name, in any keyboard layout |
+| `⌥F` | Filter the list by name, when typing goes to the command line (Settings → Behavior) |
 | `Backspace / Esc` | Correct / clear the filter |
 | `⌃F, ⌘F` | Quick search by name: this folder and the whole disk |
 | `⇧F7` | Find Files: masks, depth, text inside files, Spotlight |

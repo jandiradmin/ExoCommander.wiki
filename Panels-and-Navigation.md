@@ -2,7 +2,7 @@
 
 ## Moving around
 
-- **Enter** opens a file or enters a folder; **Backspace** or **⌥↑** goes up.
+- **Enter** opens a file or enters a folder; **⌥↑** goes up. **Backspace** only erases: in the filter, or in the command line.
 - **⌥↓** enters the folder under the cursor without ever opening a file.
 - **← / →** put the cursor on the first / last item.
 - **⌘[** and **⌘]**, **⌥← / ⌥→** or the mouse side buttons go back and forward in the panel's own history; the cursor returns to the file it was on.
@@ -13,9 +13,11 @@ On a MacBook keyboard ⌃PageUp / ⌃PageDown are fn+⌃+↑/↓, which macOS ta
 
 ## Filter by typing
 
-Just type: the list shows only names containing what you typed, in any keyboard layout — a letter typed on the Ukrainian or Russian layout matches its English key too. What you typed is shown in a line under the list.
+Just type: the list shows only names containing what you typed, in any keyboard layout — a letter typed on the Ukrainian or Russian layout matches its English key too. Names typed in the wrong layout are found as well: `ghbdtn` finds `привет`, with the other reading shown gray in brackets. What you typed is shown in a line under the list.
 
 With `*`, `?` or `;` it's a mask: `*.jpg;*.png`. **Backspace** erases, **Esc** clears the filter (the selection stays).
+
+With **Settings → Behavior → typing goes to the command line** on, letters go to the command line, as in Far Manager, and **⌥F** filters the list.
 
 ## Path field
 
