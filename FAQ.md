@@ -13,7 +13,7 @@ SFTP is built in: ⌘K or `user@host:/path`. It uses the system ssh, so SSH keys
 Yes. Zip, rar, 7z, tar, tgz, iso and more open like folders: look inside, preview files and extract only what you need with F5.
 
 **Why does macOS say the app can't be checked?**
-The app isn't notarized by Apple yet. Open it once with right click → Open, or System Settings → Privacy & Security → Open Anyway.
+Only versions before 0.11.1 did that: they weren't notarized. Update to the latest release, which is signed with Developer ID and notarized by Apple. For an old version: right click → Open, or System Settings → Privacy & Security → Open Anyway.
 
 **Why doesn't ⌃PageUp / ⌃PageDown work on my MacBook?**
 On the built-in keyboard they are fn+⌃+↑/↓, which macOS uses for window tiling. Use ⌥↑ / ⌥↓.
