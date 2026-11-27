@@ -54,11 +54,13 @@ The same list as **F1** in the app.
 | `F4` | Open in the text editor (chosen in Settings) |
 | `⇧F4` | New empty file, opened in the editor |
 | `F5` | Copy to the other panel |
+| `⇧F5` | Copy the file under the cursor under a new name, here or along a path |
 | `F6` | Move to the other panel, or rename with a path |
 | `⇧F6` | Rename the file under the cursor |
 | `F7, ⌘⇧N` | New folder |
 | `F8, Delete, ⌘Backspace` | Move to Trash |
 | `⇧F8, ⇧Delete` | Delete permanently (always asks) |
+| `⇧` | Held down: the function bar shows the ⇧F4, ⇧F5, ⇧F6, ⇧F8 commands, clickable |
 | `⌘I` | Get Info |
 | `⌘R` | Reveal in Finder |
 | `⌘T` | Open the folder in Terminal |

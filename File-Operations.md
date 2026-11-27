@@ -5,12 +5,15 @@
 | Keys | What it does |
 |---|---|
 | **F5** | Copy to the other panel. The dialog shows the destination path, which you can edit |
+| **⇧F5** | Copy As: a copy of the file under the cursor under a new name. Just a name — in the same folder; a path (relative, `~` or `/`) — there, missing folders are created |
 | **F6** | Move to the other panel; type just a new name and F6 renames |
 | **⇧F6** | Rename the file under the cursor (name only) |
 | **F7** / **⌘⇧N** | New folder |
 | **⇧F4** | New empty text file, opened in your editor |
 | **F8**, **Delete**, **⌘Backspace** | Move to the Trash |
 | **⇧F8**, **⇧Delete** | Delete for good (always asks first) |
+
+Hold **Shift** and the F-key bar shows the ⇧ commands (New, Copy as, Rename, Wipe), as in Far Manager — they can be clicked.
 
 ## Background operations
 
