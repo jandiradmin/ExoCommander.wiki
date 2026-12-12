@@ -2,7 +2,7 @@
 
 ## Quick Look
 
-**Space** or **F3** opens Quick Look, the same preview as in Finder.
+**Space** or **F3** opens Quick Look, the same preview as in Finder. On a folder, **F3** counts its size instead (see Panels and Navigation).
 
 ## Viewer
 

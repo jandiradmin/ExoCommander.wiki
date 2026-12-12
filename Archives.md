@@ -14,3 +14,8 @@ On the archive itself:
 - **⇧Enter** opens it in Archive Utility.
 
 Name conflicts while unpacking are handled the same way as when copying.
+
+## Pack and unpack
+
+- **⇧F1** packs the selection (also in the File and context menus): zip, 7z, tar.gz, tar.xz or tar; compression level 0–9 (0 — no compression); a password for zip (AES-256 or ZipCrypto). Ticks: put the archive in the other panel's folder, leave out `.DS_Store`, move the sources to the Trash.
+- **⇧F2** unpacks the selected archives into the other panel's folder, each into a folder of its own name by default. An archive with a password asks for it.

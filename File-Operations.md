@@ -17,7 +17,9 @@ Hold **Shift** and the F-key bar shows the ⇧ commands (New, Copy as, Rename, W
 
 ## Background operations
 
-Copies, moves and deletes run in the background. A slim line above the F-key bar shows the file, the progress, the speed and the time left. **Details** opens a window with two bars (the current file and everything) and an **In Background** button; **Cancel** stops it. Start another operation meanwhile and it waits in the queue (“+1 waiting”).
+Copies, moves and deletes run in the background. A slim line above the F-key bar shows the file, the progress, the speed and the time left. **Details** opens a window with two bars (the current file and everything) and an **In Background** button; **Cancel** stops it. Start another operation meanwhile and it waits in the queue (“+1 waiting”). Click **+N waiting**, or **File → Operation Queue…**, to see the list: the running operation with its progress on top, the waiting ones below. **Del** removes a waiting one (on the running one it asks and stops it), **⌥↑ / ⌥↓** change the order, **Esc** closes.
+
+Fields where a path is typed (F5 / F6 / ⇧F5 “to”, an F2 command, Find Files' folder) suggest folders and files under the field as you type: **↑↓** choose, **Enter** or **Tab** puts the choice in, **Esc** hides the list.
 
 Files are written through a temporary file, so a cancelled copy never leaves a half-written file under the real name.
 

@@ -50,6 +50,7 @@ The same list as **F1** in the app.
 | Keys | Action |
 |---|---|
 | `Space, F3` | Quick Look; a type macOS doesn't know opens in the viewer |
+| `F3 on a folder` | Its size and the selected folders' in place of <DIR>; on ".." — every folder; Esc stops |
 | `⌥F3` | Viewer: any file as text or HEX, copy part or all of it |
 | `F4` | Open in the text editor (chosen in Settings) |
 | `⇧F4` | New empty file, opened in the editor |
@@ -66,6 +67,9 @@ The same list as **F1** in the app.
 | `⌘T` | Open the folder in Terminal |
 | `⌃P` | Permissions, group and dates |
 | `F12 / ⇧F12` | Copy the path / the paths of the selection |
+| `⇧F1` | Pack the selection: zip, 7z, tar.gz, tar.xz, tar |
+| `⇧F2` | Unpack the selected archives into the other panel |
+| `⌃R` | Read the folder again |
 | `File menu` | Multi-Rename: masks, counter, find and replace, editor |
 | `Right click` | Context menu |
 | `Drag / ⇧-drag` | Copy / move, also to and from Finder |

@@ -41,10 +41,14 @@ The **star** left of the path, or **⌘F1 / ⌘F2** (also ⌥F1 / ⌥F2, ⌃1 / 
 
 Click a column header, or use **View → Sort by Name, Size, Modified, Type**, and **Ascending / Descending**.
 
-- Folders always stay on top.
+- Folders stay on top; untick **View → Folders First** (also in the toolbar's sort menu) to sort them among the files. Each panel keeps its own choice.
 - Names are compared without case, as in Far Manager: signs (`_`) first, then digits, then letters (`_Auto`, `2026…`, `Auto`, `Авто`).
 - **Type** sorts by extension, then by name — files and folders alike (`site.com`, `site.ru`).
 
+## Folder sizes
+
+**F3** on a folder counts its size, and that of the selected folders, and shows it in the Size column instead of `<DIR>`. On `..` it counts every folder of the list. While it counts, the number grows in a pale colour; done, it turns to the normal one. The status line shows the total so far; **Esc** stops. Also **File → Folder Size**. Space on a folder still opens Quick Look.
+
 ## Panels update themselves
 
-When files change in the shown folder (Finder, Terminal, a download), the panel updates by itself. If the folder is deleted, the panel goes to the nearest folder above that still exists.
+When files change in the shown folder (Finder, Terminal, a download), the panel updates by itself; **⌃R** reads the folder again. If the folder is deleted, the panel goes to the nearest folder above that still exists.

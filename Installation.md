@@ -6,7 +6,7 @@
 
 1. Download the latest release from [Releases](https://github.com/jandiradmin/ExoCommander/releases/latest) and unzip it.
 2. Move **ExoCommander** to the Applications folder.
-3. Open it. Since 0.11.1 the app is signed with Developer ID and notarized by Apple, so macOS opens it without the “unidentified developer” warning.
+3. Open it. The app is signed with Developer ID and notarized by Apple, so macOS opens it without the “unidentified developer” warning.
 
 ## Homebrew
 

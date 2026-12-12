@@ -12,7 +12,7 @@ Colouring files by type and the groups. See [Themes and Appearance](Themes-and-A
 
 ## Columns
 
-Show **Size** and **Modified**. The widths fit the font by themselves; the name column takes the rest. Drag column borders to resize.
+Choose the columns after the name and their order (the arrows): **Extension**, **Size**, **Modified**, **Created**, **Permissions** (`drwxr-xr-x`), **Owner and group**. With **Extension** on, the name column shows names without it. The widths fit the font by themselves; the name column takes the rest. Drag column borders to resize.
 
 ## Behavior
 
