@@ -22,6 +22,8 @@ Update with:
 brew upgrade --cask exocommander
 ```
 
+Since 0.12.2 ExoCommander checks once a day whether there is a newer version and tells you. It only asks GitHub for the latest version number; nothing about you is sent. Check at any time: ExoCommander → Check for Updates…. To turn it off: Settings → Behavior.
+
 ## Language
 
 ExoCommander speaks English, Ukrainian and Russian. It follows macOS, or choose the language in **Settings → Behavior** (takes effect after a restart).
