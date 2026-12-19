@@ -4,7 +4,7 @@
 
 | In the list | |
 |---|---|
-| **Ins** or **+** | Add a command |
+| **Ins** or **+** | Add a command; its line starts with the file under the cursor |
 | **F4** | Edit |
 | **Del** | Delete |
 | **⌥↑ / ⌥↓** | Reorder |
