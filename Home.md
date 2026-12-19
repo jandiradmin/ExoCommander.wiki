@@ -2,7 +2,7 @@
 
 **A fast two-panel file manager for macOS**, in the spirit of Far Manager and Total Commander, written in Swift and AppKit. Copy, move, unpack, upload to servers and run commands without reaching for the mouse.
 
-macOS 13 Ventura or later · Apple silicon and Intel · English, Українська, Русский
+Free · macOS 13 Ventura or later · Apple silicon and Intel · English, Українська, Русский · [What's new](https://exocommander.top/changelog.html)
 
 [Download the latest release](https://github.com/jandiradmin/ExoCommander/releases/latest) · [Website](https://exocommander.top) · [Install with Homebrew](Installation)
 

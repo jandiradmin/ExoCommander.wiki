@@ -22,4 +22,4 @@ On the built-in keyboard they are fn+⌃+↑/↓, which macOS uses for window ti
 macOS takes F11 for Show Desktop.
 
 **Which Macs and languages are supported?**
-macOS 13 Ventura and newer, Apple silicon and Intel. English, Ukrainian and Russian.
+macOS 13 Ventura and newer, Apple silicon and Intel. English, Ukrainian and Russian. The Intel version passes the same automatic tests, but has not been tried on a real Intel Mac yet: if you have one, please tell me how it works.
