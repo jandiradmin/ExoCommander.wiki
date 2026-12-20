@@ -13,4 +13,6 @@
 - text inside files, with case and regular expressions,
 - **Spotlight** to find text in PDF, Word and Excel documents too.
 
+Results are sorted by name, as in the panels; a click on a column header sorts by folder, size or date.
+
 Found files can be opened, revealed, or shown in the panel.

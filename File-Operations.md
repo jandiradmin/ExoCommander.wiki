@@ -50,3 +50,4 @@ Drag files between the panels and to or from Finder. It copies; hold **⇧** to 
 | **⌘T** | Open the folder in a terminal app (iTerm2 if installed, otherwise Terminal) |
 | **F12** / **⇧F12** | Copy the path / the paths of the selected files |
 | Right click | Context menu, with Open With |
+| F9 | The same context menu for the file under the cursor (or the selected files) |

@@ -72,6 +72,7 @@ The same list as **F1** in the app.
 | `⌃R` | Read the folder again |
 | `File menu` | Multi-Rename: masks, counter, find and replace, editor |
 | `Right click` | Context menu |
+| `F9` | The same context menu for the file under the cursor (or the selected files) |
 | `Drag / ⇧-drag` | Copy / move, also to and from Finder |
 
 ## Clipboard
