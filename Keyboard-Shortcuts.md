@@ -22,6 +22,9 @@ The same list as **F1** in the app.
 | `Tab, ↑↓` | In the path field: complete the folder name, pick one from the suggestions |
 | `Enter` | On an archive (zip, tar, tgz, 7z…): open it as a folder; F5 takes files out |
 | `⌘K` | Connect to a server (SFTP); user@host:/path also works in the path field |
+| `⌘⇧C` | Volumes: disks and flash drives |
+| `⌘E` | Eject the disk under the cursor, or the one this folder is on |
+| `⌥⌘P` | Processes in the panel: CPU and memory; F8 quit, ⇧F8 force quit |
 | `⌘⇧.` | Show / hide hidden files |
 | `⌃L` | Thumbnails: the other panel shows the pictures, videos and PDFs of the active one; click puts the cursor, double click opens Quick Look |
 | `⌃= / ⌃−` | Larger / smaller thumbnails |

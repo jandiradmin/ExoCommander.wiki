@@ -35,7 +35,7 @@ The **star** left of the path, or **⌘F1 / ⌘F2** (also ⌥F1 / ⌥F2, ⌃1 / 
 
 - Pick a folder with **1–9**, then **A–Z** — the physical key, so it works in any layout.
 - **⌘D** or **+ Add** adds the current folder; **Del** removes one.
-- The last item is **Connect to Server…** (⌘K).
+- Below them, always there: **Same Folder** (X, the other panel's folder), **Volumes** (V, disks and flash drives, also ⌘⇧C), **Processes** (P, also ⌥⌘P) and **Connect to Server…** (Z, ⌘K).
 
 ## Sorting
 
@@ -52,3 +52,20 @@ Click a column header, or use **View → Sort by Name, Size, Modified, Type**, a
 ## Panels update themselves
 
 When files change in the shown folder (Finder, Terminal, a download), the panel updates by itself; **⌃R** reads the folder again. If the folder is deleted, the panel goes to the nearest folder above that still exists.
+
+## Disks
+
+**Volumes** (V in Favorites, **Go → Volumes** ⌘⇧C, the toolbar's disk button) shows the disks and flash drives.
+
+To **eject** one: **⌘E**, **Eject** in the context menu (also F9), or **⏏** next to the path and on the toolbar. It ejects the disk under the cursor, or else the disk the folder is on — one disk at a time. The panels open on that disk move to `/Volumes` first, because an open folder keeps a disk busy.
+
+## Processes
+
+**Go → Processes** (⌥⌘P), or **P** in Favorites, shows the running programs in the panel instead of the files, with **CPU %** and **memory** (the same numbers as Activity Monitor), refreshed every 2 seconds. The busiest are on top; click a header to sort by name, PID or memory.
+
+- **Programs / All Processes** at the top (also ⌘⇧. and the context menu): programs with windows, as in ⌘Tab, or every process.
+- **F8 / Del** asks the program to quit, as from its own menu (it may ask to save). **⇧F8 / ⇧Del** force quits it. Both ask first.
+- **Enter** brings the program to the front; **F9** opens its menu (Reveal in Finder, Copy PID).
+- **..**, **⌥↑** or going to any folder brings the files back.
+
+Processes of the system and of other users are listed without numbers and can't be quit: macOS doesn't allow it without administrator rights. Not in the App Store build: the sandbox allows neither.
