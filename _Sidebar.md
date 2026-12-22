@@ -11,7 +11,7 @@
 - [Command Line](Command-Line)
 - [User Commands (F2)](User-Commands)
 - [Multi-Rename](Multi-Rename)
-- [Find Files](Find-Files)
+- [Find Files and Duplicates](Find-Files)
 - [Permissions and Dates](Permissions-and-Dates)
 - [Themes and Appearance](Themes-and-Appearance)
 - [Settings](Settings)

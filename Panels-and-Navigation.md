@@ -47,6 +47,8 @@ Click a column header, or use **View → Sort by Name, Size, Modified, Type**, a
 
 ## Folder sizes
 
+The status line under each panel shows on the left how many items there are and, when some are selected, how many and how big. On the right it shows the item under the cursor: created and modified dates and permissions (`-rw-r--r-- 644`), as much as fits.
+
 **F3** on a folder counts its size, and that of the selected folders, and shows it in the Size column instead of `<DIR>`. On `..` it counts every folder of the list. While it counts, the number grows in a pale colour; done, it turns to the normal one. The status line shows the total so far; **Esc** stops. Also **File → Folder Size**. Space on a folder still opens Quick Look.
 
 ## Panels update themselves

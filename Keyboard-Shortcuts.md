@@ -96,6 +96,7 @@ The same list as **F1** in the app.
 | `Backspace / Esc` | Correct / clear the filter |
 | `⌃F, ⌘F` | Quick search by name: this folder and the whole disk |
 | `⇧F7` | Find Files: masks, depth, text inside files, Spotlight |
+| `⌥F7` | Find Duplicates: files with the same contents; the copies to the Trash, the oldest stays |
 
 ## Application
 
