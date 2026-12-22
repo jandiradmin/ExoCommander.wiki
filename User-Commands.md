@@ -39,3 +39,12 @@ File names are quoted for the shell, also inside quotes written in the command. 
 | <code>cp -R %S %o</code> | copies the selection into the other panel's folder |
 | <code>open -a Preview %S</code> | opens the selected files in an app |
 | <code>ssh !?Server?user@host!</code> | in Terminal: connects to the server you type |
+
+## Share and import
+
+In **Settings → Commands**:
+
+- **Share…** writes the selected commands, or all of them, to an `.exocommands` file, or sends it. The window shows exactly what goes into the file: check that there are no passwords, server names or private paths.
+- **Import…** adds commands from a file. **Enter** on the file in a panel and a double-click in Finder do the same.
+
+Before anything is added, the commands are shown in full, with hidden characters written out. A command can do anything you can, so add only what you understand or trust. Nothing runs until you choose it in the F2 menu. Commands you already have are skipped; a key that is already taken is left empty.

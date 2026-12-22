@@ -12,6 +12,16 @@
 
 A theme colours the lists, the cursor, the column headings, the F-key bar and the command line (including its 16 terminal colours). In the active panel the cursor is filled; in the other panel it is a thin frame. Selected files keep their colour under the cursor too.
 
+## Share, import and make themes
+
+The button next to the theme in **Settings → Appearance**:
+
+- **Share Theme…** writes the current theme to an `.exotheme` file, or sends it with AirDrop, Mail or Messages. You can add your name as the author.
+- **Import Theme…** adds a theme from a file. **Enter** on the file in a panel and a double-click in Finder do the same. A sample is shown first.
+- **Remove Theme…** removes a theme that was added from a file.
+
+To make your own: share any theme, open the file in a text editor, change the name and the colors (`"#rrggbb"`), import it. The file holds only colors: `background`, `text`, `dim`, `folder`, `marked` (selected files), `cursor`, `cursorText`, `media`, `document`, `archive`, `program`, `bar`.
+
 ## Transparency and blur
 
 Like in iTerm2:
